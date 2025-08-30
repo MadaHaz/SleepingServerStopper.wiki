@@ -12,6 +12,6 @@ I will briefly touch upon how you can set up your workspace, as well as provide 
 ***
 
 # Table of Contents:
-- Codebase Structure
+- [[Codebase Structure]]
 - How the mod works
 - Resources
