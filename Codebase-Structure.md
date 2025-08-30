@@ -1,4 +1,3 @@
-# Codebase Structure
 The codebase structure is pretty simple, though I imagine that the base directory will become pretty crowded as more versions are supported, but that's an issue for another time.
 
 The current structure looks like this: (as of 31/08/2025)
